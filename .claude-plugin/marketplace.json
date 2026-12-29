@@ -1,0 +1,18 @@
+{
+  "name": "dibtracog",
+  "owner": {
+    "name": "Chetan Agarwal",
+    "url": "https://github.com/dibtracog"
+  },
+  "metadata": {
+    "description": "Plugins by Chetan Agarwal"
+  },
+  "plugins": [
+    {
+      "name": "app-demo-video",
+      "source": "./",
+      "description": "Turn your web app into a finished demo film with music, by asking Claude.",
+      "category": "productivity"
+    }
+  ]
+}

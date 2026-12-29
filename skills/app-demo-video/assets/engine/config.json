@@ -1,0 +1,29 @@
+{
+  "app": "http://localhost:3000",
+  "urlLabel": "yourapp.com",
+  "title": "App Name",
+  "duration": 16,
+  "today": "2026-06-14",
+  "ready": "body *",
+  "loading": ".skeleton",
+  "blockPaths": [
+    "/sw.js"
+  ],
+  "allowWritesTo": [],
+  "fonts": "family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Inter:wght@400..700&family=JetBrains+Mono:wght@500",
+  "theme": {
+    "ink": "#14213d",
+    "paper": "#f6f3ec",
+    "accent": "#ff7a59",
+    "dark": "#0d1528",
+    "head": "\"Bricolage Grotesque\"",
+    "headWeight": 700,
+    "headTracking": "-.035em",
+    "body": "Inter",
+    "mono": "\"JetBrains Mono\"",
+    "appBg": "#ffffff",
+    "statusInk": "#14213d",
+    "radius": 20
+  },
+  "drift": 0.012
+}

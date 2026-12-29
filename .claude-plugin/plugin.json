@@ -1,0 +1,19 @@
+{
+  "name": "app-demo-video",
+  "version": "1.0.0",
+  "description": "Turn your web app into a finished demo film. Claude drives your real app on an animated stage, renders it frame by frame, writes the music and hands you an MP4.",
+  "author": {
+    "name": "Chetan Agarwal",
+    "url": "https://github.com/dibtracog"
+  },
+  "homepage": "https://github.com/dibtracog/app-demo-video",
+  "repository": "https://github.com/dibtracog/app-demo-video",
+  "license": "MIT",
+  "keywords": [
+    "demo",
+    "video",
+    "promo",
+    "launch",
+    "product-film"
+  ]
+}
